@@ -1,0 +1,138 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    font-family: "Noto Sans Kannada", sans-serif;
+    background: linear-gradient(135deg, #2b001b, #690b42, #16001e);
+    color: white;
+}
+
+.container {
+    width: 100%;
+    max-width: 650px;
+    padding: 45px 25px;
+    text-align: center;
+    border: 1px solid #ffb6d5;
+    border-radius: 25px;
+    background: rgba(255,255,255,0.09);
+    box-shadow: 0 0 35px rgba(255, 105, 180, 0.25);
+    animation: appear 1.5s ease;
+}
+
+.flowers {
+    font-size: 45px;
+    margin-bottom: 20px;
+    animation: float 3s infinite ease-in-out;
+}
+
+.tag {
+    color: #ffd1e6;
+    letter-spacing: 2px;
+    font-size: 14px;
+    margin-bottom: 25px;
+}
+
+h1 {
+    color: #ffb6d5;
+    font-size: 36px;
+    margin-bottom: 20px;
+    text-shadow: 0 0 15px #ff69b4;
+}
+
+h2 {
+    color: #ffe0ef;
+    margin-bottom: 25px;
+    font-size: 23px;
+}
+
+.message {
+    font-size: 17px;
+    line-height: 2;
+    color: #fff0f6;
+    margin-bottom: 30px;
+}
+
+button {
+    padding: 15px 25px;
+    border: none;
+    border-radius: 30px;
+    background: linear-gradient(45deg, #ff4081, #ff85ad);
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    box-shadow: 0 5px 20px #ff408155;
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: scale(1.08);
+    box-shadow: 0 0 25px #ff69b4;
+}
+
+.hidden {
+    display: none;
+}
+
+#surprise {
+    margin-top: 30px;
+    padding: 25px;
+    border-radius: 20px;
+    background: rgba(255, 192, 203, 0.15);
+    animation: appear 1s ease;
+}
+
+#surprise p {
+    line-height: 2;
+    color: #ffe0ef;
+}
+
+footer {
+    margin-top: 35px;
+    color: #ffc0da;
+    font-size: 15px;
+}
+
+@keyframes appear {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes float {
+    0%, 100% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(-12px);
+    }
+}
+
+.music-player {
+    margin-top: 25px;
+    padding: 15px;
+    border-radius: 15px;
+    background: rgba(255,255,255,0.12);
+}
+
+.music-player p {
+    margin-bottom: 12px;
+    color: #ffd1e6;
+}
+
+.music-player audio {
+    width: 100%;
+}
